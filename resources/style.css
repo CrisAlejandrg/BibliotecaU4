@@ -1,0 +1,142 @@
+/* ==========================================================================
+   Estilos Personalizados - Biblioteca Digital (style.css)
+   ========================================================================== */
+
+:root {
+    --upemor-green: #5b21b6;
+    --upemor-dark-green: #4c1d95;
+    --upemor-gold: #c084fc;
+    --upemor-light-gray: #f5f3ff;
+    --upemor-dark-gray: #1e1b4b;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: #333333;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Personalización de colores institucionales */
+.bg-primary {
+    background-color: var(--upemor-green) !important;
+}
+
+.bg-dark {
+    background-color: #1e1b4b !important;
+}
+
+.text-primary {
+    color: var(--upemor-green) !important;
+}
+
+.text-warning {
+    color: var(--upemor-gold) !important;
+}
+
+.border-warning {
+    border-color: var(--upemor-gold) !important;
+}
+
+.btn-primary {
+    background-color: var(--upemor-green);
+    border-color: var(--upemor-green);
+}
+
+.btn-primary:hover, 
+.btn-primary:focus {
+    background-color: var(--upemor-dark-green);
+    border-color: var(--upemor-dark-green);
+}
+
+.btn-outline-primary {
+    color: var(--upemor-green);
+    border-color: var(--upemor-green);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--upemor-green);
+    border-color: var(--upemor-green);
+    color: #ffffff;
+}
+
+.btn-warning,
+.bg-warning {
+    background-color: #9333ea !important;
+    border-color: #9333ea !important;
+    color: #ffffff !important;
+}
+
+.btn-warning:hover {
+    background-color: #7e22ce !important;
+    border-color: #7e22ce !important;
+    color: #ffffff !important;
+}
+
+.btn-outline-warning {
+    color: #d8b4fe !important;
+    border-color: #d8b4fe !important;
+}
+
+.btn-outline-warning:hover {
+    background-color: #9333ea !important;
+    border-color: #9333ea !important;
+    color: #ffffff !important;
+}
+
+/* Logotipo */
+.logo-img {
+    transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+    transform: scale(1.05);
+}
+
+.hover-light:hover {
+    color: #ffffff !important;
+    text-decoration: underline;
+}
+
+.hover-warning:hover {
+    color: var(--upemor-gold) !important;
+}
+
+/* Sección Hero */
+.hero-section {
+    background: linear-gradient(135deg, var(--upemor-green) 0%, #3b0764 100%);
+    box-shadow: inset 0 -10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.hero-bg-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.08) 0%, rgba(0, 0, 0, 0.3) 100%);
+    pointer-events: none;
+}
+
+/* Efectos Hover */
+.hover-lift {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(91, 33, 182, 0.15) !important;
+}
+
+.hover-primary:hover {
+    color: var(--upemor-green) !important;
+}
+
+/* Clases Útiles */
+.display-none {
+    display: none !important;
+}
+
+h2 {
+    color: #3b0764;
+}
